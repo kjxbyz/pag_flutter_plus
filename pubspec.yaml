@@ -1,0 +1,27 @@
+name: pag_flutter_plus
+description: "A Flutter plugin for rendering Tencent PAG animations on Android and iOS, backed by the native PAGView."
+version: 0.0.1-dev.0
+homepage: https://pag.io
+repository: https://github.com/kjxbyz/pag_flutter_plus
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.kjxbyz.plugins.pag_flutter_plus
+        pluginClass: PagFlutterPlugin
+      ios:
+        pluginClass: PagFlutterPlugin

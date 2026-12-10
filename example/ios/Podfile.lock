@@ -1,0 +1,29 @@
+PODS:
+  - Flutter (1.0.0)
+  - libpag (4.5.106)
+  - pag_flutter_plus (0.1.0):
+    - Flutter
+    - libpag (= 4.5.106)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - pag_flutter_plus (from `.symlinks/plugins/pag_flutter_plus/ios`)
+
+SPEC REPOS:
+  trunk:
+    - libpag
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  pag_flutter_plus:
+    :path: ".symlinks/plugins/pag_flutter_plus/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  libpag: 95cbcdc253f2612a9a81328b2b98e1a840a88ddf
+  pag_flutter_plus: cc1fed06eab9dbf2da363fbd2956890f73013478
+
+PODFILE CHECKSUM: afd655d0253ba6787baf5caa519dee232e94ba5b
+
+COCOAPODS: 1.17.0
